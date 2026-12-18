@@ -1,0 +1,6 @@
+{
+  "name": "DocuMind AI",
+  "description": "Understand Your Documents. Discover Knowledge. Full-stack RAG document intelligence platform powered by Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

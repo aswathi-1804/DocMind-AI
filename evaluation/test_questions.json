@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sample_q1",
+    "category": "factual",
+    "question": "What document formats and maximum file size are supported for ingestion?",
+    "expected_answer": "PDF, DOCX, and TXT files up to 25 MB are supported.",
+    "expected_doc_ids": [],
+    "expected_chunk_ids": []
+  },
+  {
+    "id": "sample_q2",
+    "category": "synthesis",
+    "question": "How does the RAG pipeline prevent prompt injection and fabricated citations?",
+    "expected_answer": "Retrieved context is enclosed in untrusted delimiters and citations are verified strictly against retrieved chunk indices.",
+    "expected_doc_ids": [],
+    "expected_chunk_ids": []
+  }
+]
